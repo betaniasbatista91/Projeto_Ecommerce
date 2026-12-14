@@ -46,26 +46,27 @@ As entidades `fornecedor` e `vendedor_terceiro` mantêm identificadores fiscais 
 
 ### 🗂️ Estrutura do Repositório
 ```text
-ecommerce-sql-projeto/
-├── README.md                    # Documentação completa do projeto
-├── sql/
-│   ├── 01_create_schema.sql     # Script DDL para criação do banco, tabelas e constraints
-│   ├── 02_insert_data.sql       # Script DML com massa de dados para testes
-│   └── 03_queries.sql           # Script DQL com consultas analíticas e perguntas de negócio
-└── docs/
-    └── modelo-eer.png           # Diagrama Entidade-Relacionamento Estendido (opcional)
+├── README.md
+└── Projeto_Dados_SQL.sql
 ```
 ---
 
 # 🚀 Como Executar o Projeto
 
-Pré-requisitos: Tenha um SGBD relacional instalado (recomendado: MySQL 8.0+) e um cliente SQL como MySQL Workbench, DBeaver ou VS Code.
+Clone o repositório:
+Bash
+git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
 
-Criação do Esquema: Execute o arquivo `sql/01_create_schema.sql` para criar o banco de dados `ecommerce_desafio` e toda a sua estrutura de tabelas.
+Abra o ambiente SQL:
 
-Carga de Dados: Execute o arquivo `sql/02_insert_data.sql` para popular as tabelas com registros de clientes PF/PJ, produtos, estoques, fornecedores, pedidos, pagamentos e entregas.
+Abra o MySQL Workbench ou o DBeaver e conecte-se ao seu servidor MySQL.
 
-Execução das Consultas: Abra e execute os blocos do arquivo `sql/03_queries.sql` para visualizar os resultados das análises.
+Execute o script completo:
+
+Abra o arquivo Projeto_Dados_SQL.sql no seu editor SQL e execute-o integralmente.
+
+Ele criará o banco de dados, todas as tabelas e restrições (DDL), inserirá os dados de teste (DML) e rodará as consultas (SELECT, WHERE, atributos derivados, ORDER BY, HAVING e JOINs).
+
 ---
 ## 📊 Perguntas de Negócio e Cláusulas SQL Exploradas
 
