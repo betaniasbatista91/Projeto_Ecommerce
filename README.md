@@ -62,4 +62,4 @@ SGBD: MySQL 8.0
 Modelagem: Modelo Relacional / EER
 ---
 👨‍💻 Autor
-Desenvolvido por Betania Batista — conecte-se comigo no LinkedIn ou confira outros projetos aqui no GitHub!
+Desenvolvido por Betania Batista — conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/betaniasb/) ou confira outros projetos aqui no GitHub!
